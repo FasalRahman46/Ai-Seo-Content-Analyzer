@@ -5,6 +5,8 @@ Python · BeautifulSoup · urllib3 · Gemini API · Pydantic · Streamlit · Pan
 
 A local-first on-page SEO auditing tool based on the uploaded original project. Extracts page metadata, headings, visible text, image alt attributes and link counts; calculates a transparent on-page checklist score; optionally requests structured Gemini recommendations; compares pages and exports an Excel report.
 
+[![SEO analyzer checks](https://github.com/FasalRahman46/Ai-Seo-Content-Analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/FasalRahman46/Ai-Seo-Content-Analyzer/actions/workflows/tests.yml)
+
 ## Architecture
 
 ```text
@@ -62,9 +64,10 @@ The score is a transparent 100-point **demo checklist**, not a search-engine ran
 - `tests/test_seo.py`: regression tests
 - `.github/workflows/tests.yml`: read-only CI; tests and offline report generation
 - `outputs/demo_analysis.json`: actual offline demo result
+- `outputs/demo_report.xlsx`: original synthetic demo workbook
 
 ## Verification
 
-21 automated tests passed in the upgrade environment; the CLI generated a real Excel workbook from the synthetic fixture. Tests cover extraction, scoring, comparison, URL restrictions, DNS validation, redirect checks, size limits, suspicious instructions, mocked Gemini response validation and safe spreadsheet output. Live public-site requests, live Gemini, Streamlit browser rendering and GitHub Actions have not been verified. The CI workflow is ready for publication.
+21 automated tests passed in the upgrade environment; the CLI generated a real Excel workbook from the synthetic fixture. Tests cover extraction, scoring, comparison, URL restrictions, DNS validation, redirect checks, size limits, suspicious instructions, mocked Gemini response validation and safe spreadsheet output. On December 14, 2026, [GitHub Actions](https://github.com/FasalRahman46/Ai-Seo-Content-Analyzer/actions/runs/49250090506) independently passed all 21 tests and generated the offline Excel report (synthetic checklist score: 55/100). Live public-site requests, live Gemini and Streamlit browser rendering remain unverified.
 
 No credentials, real customer documents or private HTML are packaged. The project is a portfolio prototype, not a hosted service.
