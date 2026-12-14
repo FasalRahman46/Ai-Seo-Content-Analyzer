@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.xlsx
+.streamlit/secrets.toml
+.DS_Store
+.env.*
+!.env.example
+.pytest_cache/
+private_html/
